@@ -51,6 +51,7 @@ Free for noncommercial use. Commercial use requires prior written approval. See 
 | [AI_Skill_Function](https://github.com/ccw00325-spec/AI_Skill_Function) | Stops AI from silently filling in blanks: it asks about missing decisions and builds only the approved scope |
 | [Skill_Mutation_Testing](https://github.com/ccw00325-spec/Skill_Mutation_Testing) | Uses mutation testing to find bugs that passing tests miss |
 | [journalist-skill](https://github.com/ccw00325-spec/journalist-skill) | Finds unusual facts in Korean corporate filings and news, then proposes story pitches verified against public sources |
+| [Skill_Job_Application_Tailor](https://github.com/ccw00325-spec/Skill_Job_Application_Tailor) | Turns one job posting link into a resume and portfolio PDF tailored to that company: it matches the posting to my experience, applies the company colors, checks the first page and flags exaggerated claims before saving |
 
 ### Programs
 
