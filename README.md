@@ -60,6 +60,12 @@ Free for noncommercial use. Commercial use requires prior written approval. See 
 | [Hands_off_system](https://github.com/ccw00325-spec/Hands_off_system) | A Windows desktop app that delegates work to multiple AI agents, from design approval through test results |
 | [HILiT_Local_CI_Tool](https://github.com/ccw00325-spec/HILiT_Local_CI_Tool) | Runs GitHub Actions workflows in a clean local checkout when Actions isn't available |
 
+### Game
+
+| Repository | What it does |
+|---|---|
+| [Jobby](https://github.com/ccw00325-spec/Jobby) (private) | A 2D career-exploration game for students, starting with a veterinary clinic. Walk through the hospital, talk with NPCs, collect observations, and connect evidence in a handoff note. Includes quest navigation, an original soundtrack, and a server integration for optional AI dialogue. |
+
 ### Promotional Website (HTML)
 
 | Repository | What it does |
