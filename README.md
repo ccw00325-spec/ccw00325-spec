@@ -62,9 +62,9 @@ Free for noncommercial use. Commercial use requires prior written approval. See 
 
 ### Game
 
-| Repository | What it does |
-|---|---|
-| [Jobby](https://github.com/ccw00325-spec/Jobby) (private) | A 2D career-exploration game for students, starting with a veterinary clinic. Walk through the hospital, talk with NPCs, collect observations, and connect evidence in a handoff note. Includes quest navigation, an original soundtrack, and a server integration for optional AI dialogue. |
+| Project | What it does | Play |
+|---|---|---|
+| [Jobby](https://github.com/ccw00325-spec/Jobby) (private source) | A 2D career-exploration game for students. Create a character, find a wanted person and jump through a chase, compare evidence and interview statements, then unlock a veterinary clinic. Includes three chapters per career, source-linked notes, budget and consent decisions, a non-graphic surgery simulation, and an original soundtrack. Choice-based guest play is live; Supabase accounts are being connected. | [Play Jobby](https://jobby-play.vercel.app) |
 
 ### Promotional Website (HTML)
 
