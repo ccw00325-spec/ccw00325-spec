@@ -4,20 +4,17 @@
 
 # Hi, I'm Chanwoo
 
-**AI Engineering · AI Agents · AX · Product Building**
+**AI-Native Engineer** · AI Agents · Web Services · Games
 
-I build products with AI and work to understand how they actually run.
+I look for what frustrates users, plan a service around it, and take it from design to deployment. I build with AI and keep it in check with tools I made myself.
 
 **Portfolio** → [cho-chanwoo.vercel.app](https://cho-chanwoo.vercel.app)
 
-### What I've done
+### Live services
 
-I recently wrapped up **HILiT**, a service that follows one selected person through a video. I built the Tracking, Re-ID, and Camera Movement technology, applied it to the service, and designed the UI.
-
-### What I'm doing now
-
-- Studying Python
-- Building programs and AI skills that make everyday work easier
+- **[HILiT Dancer](https://hilit.site)**: a social network where the dance videos you post become your portfolio and can lead to an invitation to perform together. Built in a team of three; I co-planned it and handled the screen design, development and deployment.
+- **[TOYBORO](https://toyboro.site)**: three PC games on one account, with a launcher I built
+- **[IN BLUE](https://www.inblue.site)**: a client website for a PT and Pilates studio
 
 </td>
 <td width="32%" align="center" valign="top">
@@ -34,7 +31,7 @@ I recently wrapped up **HILiT**, a service that follows one selected person thro
 
 ### Technology
 
-Built for and applied to the HILiT service.
+Person tracking built for HILiT, first a sports social network and now HILiT Dancer.
 
 | Repository | What it does |
 |---|---|
@@ -57,14 +54,18 @@ Free for noncommercial use. Commercial use requires prior written approval. See 
 
 | Repository | What it does |
 |---|---|
-| [Hands_off_system](https://github.com/ccw00325-spec/Hands_off_system) | A Windows desktop app that delegates work to multiple AI agents, from design approval through test results |
+| Hands off ([Windows](https://github.com/ccw00325-spec/Hands_off_system_window) · [macOS](https://github.com/ccw00325-spec/Hands_off_system_mac)) | A desktop app that delegates work to multiple AI agents, from design approval through test results |
 | [HILiT_Local_CI_Tool](https://github.com/ccw00325-spec/HILiT_Local_CI_Tool) | Runs GitHub Actions workflows in a clean local checkout when Actions isn't available |
 
-### Game
+### Games
 
-| Project | What it does | Play |
+I plan the games, set the rules and review every screen. AI handles much of the implementation and art. Source code is private.
+
+| Game | What it is | Play |
 |---|---|---|
-| [Jobby](https://github.com/ccw00325-spec/Jobby) (private source) | A 2D career-exploration game for students. Create a character, find a wanted person and jump through a chase, compare evidence and interview statements, then unlock a veterinary clinic. Includes three chapters per career, source-linked notes, budget and consent decisions, a non-graphic surgery simulation, and an original soundtrack. Choice-based guest play is live; Supabase accounts are being connected. | [Play Jobby](https://jobby-play.vercel.app) |
+| **카라반 로그** (Caravan Log) | A Silk Road trading game: cross the desert with your camels, trade between towns, and rebuild a ruined village with what you earn | [Windows · Mac](https://toyboro.site/caravan) |
+| **장군의 명을 받들라** (By the General's Order) | A turn-based strategy game covering five wars in Korean history across 25 episodes | [Windows · Mac](https://toyboro.site/janggun) |
+| **Jobby** | A career game where you live a full workday in one of 17 jobs | [Web · Windows · Mac](https://jobby.toyboro.site) |
 
 ### Promotional Website (HTML)
 
@@ -76,7 +77,7 @@ Free for noncommercial use. Commercial use requires prior written approval. See 
 
 | Repository | Competition | What it does |
 |---|---|---|
-| [HYUNDAI_WITH_U](https://github.com/ccw00325-spec/HYUNDAI_WITH_U) | 2026 Hyundai Motor Group In-Vehicle App Development Contest · Smart Driving & Safety (in progress, team WiTH U) | **WiTH U**, a Pleos Connect (Android Automotive) app that proves how you drove at the moment of a crash. It records speed, gear, brake, turn signal and steering at 10Hz for 7 days, sealing each minute with a SHA-256 hash chain and an in-car Keystore signature. It asks "Was that an accident?" only after a hard brake, a full stop and a shift to P, then guides the next steps by voice, drafts what to say when reporting, records your statement, and issues a 10-minute crash report that opens on a phone via QR (web/PDF) and re-verifies the signatures in the browser. I designed the system and built the app, the web report and the emulator tests (unit + mutation testing). |
+| [HYUNDAI_WITH_U](https://github.com/ccw00325-spec/HYUNDAI_WITH_U) | 2026 Hyundai Motor Group In-Vehicle App Development Contest · Smart Driving & Safety (team WiTH U) | **WiTH U**, a Pleos Connect (Android Automotive) app that proves how you drove at the moment of a crash. It records speed, gear, brake, turn signal and steering at 10Hz for 7 days, sealing each minute with a SHA-256 hash chain and an in-car Keystore signature. It asks "Was that an accident?" only after a hard brake, a full stop and a shift to P, then guides the next steps by voice, drafts what to say when reporting, records your statement, and issues a 10-minute crash report that opens on a phone via QR (web/PDF) and re-verifies the signatures in the browser. I designed the system and built the app, the web report and the emulator tests (unit + mutation testing). |
 
 ---
 
@@ -88,4 +89,4 @@ I use AI heavily in development, but I try not to treat its code as a black box.
 
 ## Interests
 
-`Python` · `AI Agents` · `LLM` · `RAG` · `Computer Vision` · `On-device AI` · `System Design` · `AX` · `Product Engineering`
+`AI Agents` · `LLM` · `RAG` · `Computer Vision` · `On-device AI` · `System Design` · `AX` · `Product Engineering` · `Game Design`
